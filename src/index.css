@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'OldStandard';
+    src: url('/fonts/OldStandardTT-Regular.ttf') format('ttf');
+    font-weight: 400;
+    font-style: normal;
+}
